@@ -2,10 +2,13 @@
 >**4-core** recommended — the devbox runs a Kubernetes cluster in Docker
 ---
 ```bash
-flyte start devbox
-OR
-flyte run <nome-script.py> --local
+#kubectl installed
+  
+flyte start devbox #Docker In Docker and ML Dashboard     
 
-#Devbox and ML Dashboard     
-#kubectl installed 
+OR
+
+flyte run <nome-script.py> --local #Python local CPU Threads
+
+Configured for training on union.ai GPU 
 ```
