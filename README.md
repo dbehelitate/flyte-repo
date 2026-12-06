@@ -3,7 +3,7 @@
 ---
 ```bash
 flyte start devbox
-or
+OR
 flyte run <nome-script.py> --local
 
 #Devbox and ML Dashboard     
