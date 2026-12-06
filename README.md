@@ -3,6 +3,9 @@
 ---
 ```bash
 flyte start devbox
+or
+flyte run <nome-script.py> --local
+
 #Devbox and ML Dashboard     
 #kubectl installed 
 ```
