@@ -3,7 +3,7 @@
 ---  
 ### Codespace
 ```bash
-#kubectl installed, so feel free to use the scripts with KinD in local or KIllercoda or a real Cluster with GPU and S3 store if you don't want to use github codespaces.
+#kubectl installed in devcontainer.
  
 flyte start devbox #Docker In Docker and ML Dashboard     
 
